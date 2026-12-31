@@ -1,0 +1,12 @@
+# Byte-compiled / cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Thư mục cache tạm của PyInstaller
+app_build/*/
+build/
+dist/
+
+# Các bản build thực thi đóng gói ở thư mục gốc
+/*.exe
